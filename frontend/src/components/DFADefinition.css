@@ -1,0 +1,217 @@
+.dfa-container {
+  width: 100%;
+}
+
+.dfa-card {
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+.dfa-card h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.dfa-description {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.formal-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.formal-section h3 {
+  margin-bottom: 1rem;
+  color: var(--primary);
+  font-size: 1.2rem;
+}
+
+.states-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.state-chip {
+  padding: 0.5rem 1rem;
+  background: var(--bg-hover);
+  color: var(--text-primary);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.state-chip.start {
+  background: #4CAF50;
+  border-color: #4CAF50;
+  color: white;
+}
+
+.state-chip.accept {
+  background: #4CAF50;
+  border-color: #4CAF50;
+  color: white;
+}
+
+.state-chip.reject {
+  background: #F44336;
+  border-color: #F44336;
+  color: white;
+}
+
+.count-info {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.alphabet-display {
+  padding: 1rem;
+  background: var(--bg-hover);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.alphabet-display code {
+  color: var(--primary);
+  font-size: 1.1rem;
+  font-family: 'Courier New', monospace;
+}
+
+.info-text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.start-state,
+.accept-states {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.transition-table {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.transition-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transition-table th,
+.transition-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.transition-table th {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.transition-table td {
+  color: var(--text-secondary);
+}
+
+.transition-table code {
+  padding: 0.25rem 0.5rem;
+  background: var(--bg-hover);
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: var(--primary);
+}
+
+.state-descriptions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.description-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.75rem;
+  background: var(--bg-hover);
+  border-radius: 8px;
+}
+
+.desc-state {
+  min-width: 150px;
+  font-weight: 600;
+}
+
+.desc-state code {
+  color: var(--primary);
+  font-family: 'Courier New', monospace;
+}
+
+.desc-text {
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.notation-section {
+  background: linear-gradient(135deg, rgba(33, 150, 243, 0.1), rgba(255, 152, 0, 0.1));
+  border: 2px solid var(--primary);
+}
+
+.notation-box p {
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.notation-detail {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.notation-box ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.notation-box li {
+  padding: 0.5rem 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .dfa-card {
+    padding: 1.5rem;
+  }
+
+  .formal-section {
+    padding: 1rem;
+  }
+
+  .description-item {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .desc-state {
+    min-width: auto;
+  }
+}

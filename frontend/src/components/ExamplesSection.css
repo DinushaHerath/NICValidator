@@ -1,0 +1,117 @@
+.examples-container {
+  width: 100%;
+}
+
+.examples-card {
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+.examples-card h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.examples-description {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.examples-section {
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.valid-title {
+  color: var(--success);
+}
+
+.invalid-title {
+  color: var(--danger);
+}
+
+.examples-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.example-item {
+  padding: 1.5rem;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.example-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.example-item.valid {
+  border-color: rgba(76, 175, 80, 0.3);
+}
+
+.example-item.valid:hover {
+  border-color: var(--success);
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.example-item.invalid {
+  border-color: rgba(244, 67, 54, 0.3);
+}
+
+.example-item.invalid:hover {
+  border-color: var(--danger);
+  background: rgba(244, 67, 54, 0.1);
+}
+
+.example-nic {
+  font-family: 'Courier New', monospace;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  letter-spacing: 1px;
+}
+
+.example-desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.example-action {
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.example-item:hover .example-action {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .examples-card {
+    padding: 1.5rem;
+  }
+
+  .examples-grid {
+    grid-template-columns: 1fr;
+  }
+}
